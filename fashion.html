@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Fashion</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+</head>
+<body onload="initApp()">
+
+<nav class="bg-blue-600 text-white p-4 flex justify-between">
+  <h1>Fashion</h1>
+  🛒 <span id="cartCount">0</span>
+</nav>
+
+<section class="grid grid-cols-1 md:grid-cols-4 gap-6 p-6">
+  <div class="bg-white p-4 rounded shadow">
+    <img src="images/jacket.jpg"
+         class="hover:scale-110 transition cursor-pointer"
+         onclick="expandImage(this)">
+    <h3>Winter Jacket</h3>
+    <p>₹2999 <span class="text-red-500">40% OFF</span></p>
+    <button onclick="addToCart('Winter Jacket',2999)"
+      class="bg-green-500 text-white px-3 py-1 mt-2 rounded">
+      Add to Cart
+    </button>
+  </div>
+</section>
+
+<div id="imgModal" class="fixed inset-0 bg-black bg-opacity-70 hidden justify-center items-center">
+  <img id="modalImg" class="w-1/2">
+</div>
+
+<script src="app.js"></script>
+</body>
+</html>

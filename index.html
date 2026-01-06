@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Fashion | ShopNow</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+</head>
+
+<body class="bg-gray-100" onload="initApp()">
+
+<!-- Navbar -->
+<nav class="bg-blue-600 text-white p-4 flex justify-between items-center">
+  <h1 class="text-xl font-bold">ShopNow - Fashion</h1>
+  <div>
+    🛒 Cart: <span id="cartCount">0</span>
+  </div>
+</nav>
+
+<!-- Sale Banner -->
+<section class="p-6 text-center">
+  <h2 class="text-3xl font-bold">Big Billion Sale 🎉</h2>
+  <p>Up to 90% OFF</p>
+</section>
+
+<!-- Products -->
+<section class="grid grid-cols-1 md:grid-cols-4 gap-6 p-6">
+
+  <!-- Product 1 -->
+  <div class="bg-white p-4 rounded shadow">
+    <img src="images/jacket.jpg"
+         class="w-full h-40 object-cover cursor-pointer hover:scale-110 transition"
+         onclick="expandImage(this)">
+    <h3 class="mt-2 font-bold">Winter Sweater & Raincoat</h3>
+    <p>₹2999 <span class="text-red-500">60% OFF</span></p>
+    <button onclick="addToCart()"
+      class="bg-green-500 text-white px-4 py-2 mt-2 rounded">
+      Add to Cart
+    </button>
+  </div>
+
+  <!-- Product 2 -->
+  <div class="bg-white p-4 rounded shadow">
+    <img src="images/shoes.jpg"
+         class="w-full h-40 object-cover cursor-pointer hover:scale-110 transition"
+         onclick="expandImage(this)">
+    <h3 class="mt-2 font-bold">Running Shoes</h3>
+    <p>₹1999 <span class="text-red-500">40% OFF</span></p>
+    <button onclick="addToCart()"
+      class="bg-blue-500 text-white px-4 py-2 mt-2 rounded">
+      Add to Cart
+    </button>
+  </div>
+
+</section>
+
+<!-- Image Modal -->
+<div id="imgModal"
+     class="fixed inset-0 bg-black bg-opacity-70 hidden justify-center items-center"
+     onclick="closeImage()">
+  <img id="modalImg" class="w-1/2 rounded">
+</div>
+
+<script src="app.js"></script>
+</body>
+</html>
